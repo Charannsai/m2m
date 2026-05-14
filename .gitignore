@@ -1,0 +1,22 @@
+node_modules/
+.next/
+.expo/
+.expo-shared/
+dist/
+build/
+
+.env
+.env.local
+.env.*.local
+
+*.log
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+
+# Native
+ios/build/
+android/app/build/
+android/.gradle/

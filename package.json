@@ -1,0 +1,15 @@
+{
+  "name": "adaptive-privacy-messaging-platform",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "shared",
+    "backend",
+    "mobile"
+  ],
+  "scripts": {
+    "typecheck": "npm --workspace @apm/shared run typecheck && npm --workspace @apm/backend run typecheck && npm --workspace @apm/mobile run typecheck",
+    "dev:backend": "npm --workspace @apm/backend run dev:all",
+    "dev:mobile": "npm --workspace @apm/mobile run start"
+  }
+}
