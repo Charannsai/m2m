@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Adaptive Privacy Messaging",
+    "slug": "adaptive-privacy-messaging",
+    "scheme": "apm",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "bundleIdentifier": "com.apm.messaging",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSContactsUsageDescription": "We use contacts to let you message people you already know.",
+        "NSUserNotificationUsageDescription": "Notifications wake the app so messages arrive while the screen is asleep."
+      }
+    },
+    "android": {
+      "package": "com.apm.messaging",
+      "permissions": ["SEND_SMS", "RECEIVE_SMS", "READ_PHONE_STATE", "POST_NOTIFICATIONS"]
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-notifications"
+    ],
+    "extra": {
+      "apiBaseUrl": "http://localhost:3000",
+      "relayWsUrl": "ws://localhost:4000"
+    }
+  }
+}
